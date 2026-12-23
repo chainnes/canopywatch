@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CanopyWatch | Forest Canopy Monitor</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="css/app.css" />
+  </head>
+  <body>
+    <a class="skip-map" href="#map">Skip to map</a>
+    <header class="topbar">
+      <div class="brand">
+        <span class="mark" aria-hidden="true"></span>
+        <div>
+          <h1>CanopyWatch</h1>
+          <p>Forest canopy health, land-cover change, and alert triage</p>
+        </div>
+      </div>
+      <div class="topbar-meta">
+        <span class="pill" id="data-label">Sample / synthetic data</span>
+        <span class="pill muted" id="engine-label">Pipeline idle</span>
+        <button type="button" id="run-pipeline">Re-run pipeline</button>
+      </div>
+    </header>
+
+    <div id="status-banner" class="status-banner" hidden></div>
+    <main class="layout">
+      <aside class="panel filters">
+        <h2>Zone filters</h2>
+        <label>
+          Island group
+          <select id="filter-island">
+            <option value="">All island groups</option>
+            <option value="Luzon">Luzon</option>
+            <option value="Visayas">Visayas</option>
+            <option value="Mindanao">Mindanao</option>
+          </select>
+        </label>
+        <label>
+          Canopy status
+          <select id="filter-health">
+            <option value="">All statuses</option>
+            <option value="healthy">Healthy</option>
+            <option value="watch">Watch</option>
+            <option value="loss">Canopy loss</option>
+          </select>
+        </label>
+        <label>
+          Alert severity
+          <select id="filter-severity">
+            <option value="">All severities</option>
+            <option value="critical">Critical</option>
+            <option value="high">High</option>
+            <option value="medium">Medium</option>
+            <option value="low">Low</option>
+          </select>
+        </label>
+        <label>
+          Search
+          <input id="filter-search" type="search" placeholder="Watershed, province, zone" />
+        </label>
+
+        <section class="stats" id="stats">
+          <article><strong id="stat-zones">0</strong><span>Zones</span></article>
+          <article><strong id="stat-alerts">0</strong><span>Alerts</span></article>
+          <article><strong id="stat-loss">0</strong><span>Loss zones</span></article>
+          <article><strong id="stat-watch">0</strong><span>Watch zones</span></article>
+        </section>
+
+        <section>
+          <h2>Alert digest</h2>
+          <p id="digest-headline" class="digest-headline">Loading digest…</p>
+          <ul id="digest-list" class="digest-list"></ul>
+        </section>
+      </aside>
+
+      <section class="map-wrap">
+        <div id="map" role="application" aria-label="Forest zone map of the Philippines"></div>
+        <div class="legend">
+          <span><i class="swatch healthy"></i> Healthy</span>
+          <span><i class="swatch watch"></i> Watch</span>
+          <span><i class="swatch loss"></i> Canopy loss</span>
+        </div>
+      </section>
+
+      <aside class="panel detail">
+        <h2 id="zone-title">Select a forest zone</h2>
+        <p id="zone-meta" class="muted">Click a polygon or an alert to inspect NDVI and EVI history.</p>
+        <dl id="zone-metrics" class="metrics"></dl>
+        <canvas id="chart" width="420" height="220" aria-label="NDVI and EVI time series"></canvas>
+        <p class="chart-caption">Monthly NDVI (green) and EVI (gold) from sample/synthetic composites.</p>
+
+        <section>
+          <h2>Open alerts</h2>
+          <ul id="alert-list" class="alert-list"></ul>
+        </section>
+
+        <section class="triage">
+          <h2>AI alert triage</h2>
+          <p class="muted">Uses a local or API LLM when configured, otherwise a deterministic offline fallback.</p>
+          <button type="button" id="triage-btn" disabled>Triage selected alert</button>
+          <article id="triage-result" class="triage-result" hidden></article>
+        </section>
+      </aside>
+    </main>
+
+    <footer>
+      Sample/synthetic Philippine watershed GIS and NDVI/EVI series for demonstration.
+      Inspired by NASA ARSET vegetation-index monitoring workflows. Not for operational enforcement.
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/chart.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

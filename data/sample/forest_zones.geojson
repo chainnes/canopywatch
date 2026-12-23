@@ -1,0 +1,585 @@
+{
+  "type": "FeatureCollection",
+  "name": "canopywatch_sample_philippine_forest_zones",
+  "crs_note": "WGS84 lon/lat",
+  "data_label": "sample/synthetic",
+  "disclaimer": "SAMPLE/SYNTHETIC DATA. Not official DENR, NAMRIA, NASA, USGS, or Copernicus data. Polygons are simplified demo envelopes around real landscape names.",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ph-palawan-cleopatra",
+      "properties": {
+        "zone_id": "ph-palawan-cleopatra",
+        "name": "Cleopatra's Needle Forest Watershed",
+        "island_group": "Luzon",
+        "province": "Palawan",
+        "watershed": "Puerto Princesa-Cleopatra Watershed",
+        "land_cover": "closed tropical forest",
+        "area_ha": 41200,
+        "centroid_lon": 118.695,
+        "centroid_lat": 9.955,
+        "data_label": "sample/synthetic",
+        "disclaimer": "Simplified synthetic envelope for demo mapping. Not an official boundary."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              118.86634,
+              9.955
+            ],
+            [
+              118.84532,
+              10.07307
+            ],
+            [
+              118.77959,
+              10.18137
+            ],
+            [
+              118.67049,
+              10.16339
+            ],
+            [
+              118.58031,
+              10.11677
+            ],
+            [
+              118.52174,
+              10.01718
+            ],
+            [
+              118.54817,
+              9.90231
+            ],
+            [
+              118.58013,
+              9.79297
+            ],
+            [
+              118.66889,
+              9.73302
+            ],
+            [
+              118.77586,
+              9.73861
+            ],
+            [
+              118.81853,
+              9.85797
+            ],
+            [
+              118.86634,
+              9.955
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ph-nsnp-sierra-madre",
+      "properties": {
+        "zone_id": "ph-nsnp-sierra-madre",
+        "name": "Northern Sierra Madre Natural Park",
+        "island_group": "Luzon",
+        "province": "Isabela",
+        "watershed": "Northern Sierra Madre Watershed",
+        "land_cover": "lowland dipterocarp forest",
+        "area_ha": 359000,
+        "centroid_lon": 122.245,
+        "centroid_lat": 17.155,
+        "data_label": "sample/synthetic",
+        "disclaimer": "Simplified synthetic envelope for demo mapping. Not an official boundary."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              122.42806,
+              17.155
+            ],
+            [
+              122.35717,
+              17.3262
+            ],
+            [
+              122.29744,
+              17.42772
+            ],
+            [
+              122.2186,
+              17.59112
+            ],
+            [
+              122.15594,
+              17.39911
+            ],
+            [
+              122.11822,
+              17.24341
+            ],
+            [
+              122.08725,
+              17.04499
+            ],
+            [
+              122.14951,
+              16.89328
+            ],
+            [
+              122.21954,
+              16.73447
+            ],
+            [
+              122.3027,
+              16.85495
+            ],
+            [
+              122.39906,
+              16.91985
+            ],
+            [
+              122.42806,
+              17.155
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ph-aurora-sierra-madre",
+      "properties": {
+        "zone_id": "ph-aurora-sierra-madre",
+        "name": "Aurora Sierra Madre Watershed",
+        "island_group": "Luzon",
+        "province": "Aurora",
+        "watershed": "Aurora Pacific Watershed",
+        "land_cover": "montane and lowland forest",
+        "area_ha": 68400,
+        "centroid_lon": 121.545,
+        "centroid_lat": 15.755,
+        "data_label": "sample/synthetic",
+        "disclaimer": "Simplified synthetic envelope for demo mapping. Not an official boundary."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.68454,
+              15.755
+            ],
+            [
+              121.66516,
+              15.86532
+            ],
+            [
+              121.60842,
+              15.95338
+            ],
+            [
+              121.52736,
+              15.93027
+            ],
+            [
+              121.45078,
+              15.91034
+            ],
+            [
+              121.39475,
+              15.81802
+            ],
+            [
+              121.39383,
+              15.69159
+            ],
+            [
+              121.46699,
+              15.62639
+            ],
+            [
+              121.52452,
+              15.55156
+            ],
+            [
+              121.604,
+              15.57043
+            ],
+            [
+              121.65939,
+              15.64998
+            ],
+            [
+              121.68454,
+              15.755
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ph-mt-pulag-agno",
+      "properties": {
+        "zone_id": "ph-mt-pulag-agno",
+        "name": "Mount Pulag Upper Agno Watershed",
+        "island_group": "Luzon",
+        "province": "Benguet",
+        "watershed": "Upper Agno Watershed",
+        "land_cover": "mossy montane forest",
+        "area_ha": 22800,
+        "centroid_lon": 120.895,
+        "centroid_lat": 16.595,
+        "data_label": "sample/synthetic",
+        "disclaimer": "Simplified synthetic envelope for demo mapping. Not an official boundary."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.00723,
+              16.595
+            ],
+            [
+              120.99453,
+              16.65897
+            ],
+            [
+              120.95021,
+              16.7159
+            ],
+            [
+              120.88053,
+              16.69562
+            ],
+            [
+              120.82698,
+              16.6735
+            ],
+            [
+              120.80392,
+              16.62174
+            ],
+            [
+              120.80009,
+              16.56713
+            ],
+            [
+              120.83344,
+              16.52396
+            ],
+            [
+              120.88066,
+              16.49528
+            ],
+            [
+              120.94361,
+              16.48855
+            ],
+            [
+              121.0117,
+              16.52
+            ],
+            [
+              121.00723,
+              16.595
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ph-samar-island",
+      "properties": {
+        "zone_id": "ph-samar-island",
+        "name": "Samar Island Natural Park",
+        "island_group": "Visayas",
+        "province": "Samar",
+        "watershed": "Samar Island Interior Watershed",
+        "land_cover": "lowland tropical forest",
+        "area_ha": 33300,
+        "centroid_lon": 125.155,
+        "centroid_lat": 12.045,
+        "data_label": "sample/synthetic",
+        "disclaimer": "Simplified synthetic envelope for demo mapping. Not an official boundary."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              125.33415,
+              12.045
+            ],
+            [
+              125.36622,
+              12.1684
+            ],
+            [
+              125.23149,
+              12.19727
+            ],
+            [
+              125.12178,
+              12.25503
+            ],
+            [
+              124.99657,
+              12.21122
+            ],
+            [
+              124.93042,
+              12.10495
+            ],
+            [
+              124.96613,
+              11.99458
+            ],
+            [
+              125.02338,
+              11.90691
+            ],
+            [
+              125.12199,
+              11.83628
+            ],
+            [
+              125.25982,
+              11.83634
+            ],
+            [
+              125.34596,
+              11.93343
+            ],
+            [
+              125.33415,
+              12.045
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ph-mt-kitanglad",
+      "properties": {
+        "zone_id": "ph-mt-kitanglad",
+        "name": "Mount Kitanglad Range Watershed",
+        "island_group": "Mindanao",
+        "province": "Bukidnon",
+        "watershed": "Kitanglad-Manupali Watershed",
+        "land_cover": "montane forest",
+        "area_ha": 47300,
+        "centroid_lon": 124.915,
+        "centroid_lat": 8.125,
+        "data_label": "sample/synthetic",
+        "disclaimer": "Simplified synthetic envelope for demo mapping. Not an official boundary."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              125.04411,
+              8.125
+            ],
+            [
+              125.04222,
+              8.19654
+            ],
+            [
+              124.97306,
+              8.23625
+            ],
+            [
+              124.89338,
+              8.25656
+            ],
+            [
+              124.82308,
+              8.21782
+            ],
+            [
+              124.745,
+              8.16868
+            ],
+            [
+              124.76256,
+              8.08583
+            ],
+            [
+              124.80364,
+              8.01255
+            ],
+            [
+              124.88922,
+              7.96812
+            ],
+            [
+              124.97934,
+              8.00172
+            ],
+            [
+              125.04395,
+              8.05249
+            ],
+            [
+              125.04411,
+              8.125
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ph-mt-apo",
+      "properties": {
+        "zone_id": "ph-mt-apo",
+        "name": "Mount Apo Watershed",
+        "island_group": "Mindanao",
+        "province": "Davao del Sur",
+        "watershed": "Mount Apo-Davao Watershed",
+        "land_cover": "montane and mossy forest",
+        "area_ha": 54900,
+        "centroid_lon": 125.275,
+        "centroid_lat": 6.985,
+        "data_label": "sample/synthetic",
+        "disclaimer": "Simplified synthetic envelope for demo mapping. Not an official boundary."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              125.43755,
+              6.985
+            ],
+            [
+              125.38905,
+              7.05341
+            ],
+            [
+              125.3293,
+              7.09597
+            ],
+            [
+              125.25168,
+              7.1364
+            ],
+            [
+              125.19409,
+              7.07215
+            ],
+            [
+              125.13669,
+              7.0229
+            ],
+            [
+              125.13223,
+              6.94587
+            ],
+            [
+              125.17556,
+              6.87789
+            ],
+            [
+              125.25717,
+              6.86925
+            ],
+            [
+              125.33854,
+              6.85515
+            ],
+            [
+              125.39743,
+              6.91156
+            ],
+            [
+              125.43755,
+              6.985
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ph-agusan-marsh",
+      "properties": {
+        "zone_id": "ph-agusan-marsh",
+        "name": "Agusan Marsh Forest Buffer",
+        "island_group": "Mindanao",
+        "province": "Agusan del Sur",
+        "watershed": "Agusan Marsh Buffer Watershed",
+        "land_cover": "freshwater swamp forest",
+        "area_ha": 19200,
+        "centroid_lon": 125.905,
+        "centroid_lat": 8.285,
+        "data_label": "sample/synthetic",
+        "disclaimer": "Simplified synthetic envelope for demo mapping. Not an official boundary."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.07259,
+              8.285
+            ],
+            [
+              126.03402,
+              8.3587
+            ],
+            [
+              125.98897,
+              8.44843
+            ],
+            [
+              125.87893,
+              8.44618
+            ],
+            [
+              125.78947,
+              8.40352
+            ],
+            [
+              125.72456,
+              8.33209
+            ],
+            [
+              125.71434,
+              8.23524
+            ],
+            [
+              125.78233,
+              8.15916
+            ],
+            [
+              125.8837,
+              8.15332
+            ],
+            [
+              125.9915,
+              8.11663
+            ],
+            [
+              126.03015,
+              8.21351
+            ],
+            [
+              126.07259,
+              8.285
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

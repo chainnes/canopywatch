@@ -1,0 +1,6 @@
+# Cloudflare Pages: static dashboard in frontend/
+# Build command: exit 0
+# Build output directory: frontend
+name = "canopywatch"
+compatibility_date = "2026-12-23"
+pages_build_output_dir = "./frontend"

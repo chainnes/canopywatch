@@ -1,0 +1,1987 @@
+{
+  "data_label": "sample/synthetic",
+  "disclaimer": "SAMPLE/SYNTHETIC NDVI/EVI TIME SERIES. Values imitate tropical forest monthly composites for pipeline testing. They are not satellite retrievals.",
+  "index_notes": {
+    "ndvi": "Normalized Difference Vegetation Index, demo range about 0.2-0.9",
+    "evi": "Enhanced Vegetation Index, demo companion series",
+    "cadence": "monthly composites from 2024-01 through 2026-11"
+  },
+  "series": {
+    "ph-palawan-cleopatra": [
+      {
+        "observed_on": "2024-01-15",
+        "ndvi": 0.7916,
+        "evi": 0.6257,
+        "cloud_fraction": 0.171,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-02-15",
+        "ndvi": 0.7929,
+        "evi": 0.6289,
+        "cloud_fraction": 0.119,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-03-15",
+        "ndvi": 0.7967,
+        "evi": 0.6296,
+        "cloud_fraction": 0.087,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-04-15",
+        "ndvi": 0.8067,
+        "evi": 0.6435,
+        "cloud_fraction": 0.087,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-05-15",
+        "ndvi": 0.8157,
+        "evi": 0.6462,
+        "cloud_fraction": 0.055,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-06-15",
+        "ndvi": 0.8235,
+        "evi": 0.6601,
+        "cloud_fraction": 0.076,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-07-15",
+        "ndvi": 0.8225,
+        "evi": 0.6522,
+        "cloud_fraction": 0.142,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-08-15",
+        "ndvi": 0.8068,
+        "evi": 0.6424,
+        "cloud_fraction": 0.085,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-09-15",
+        "ndvi": 0.8079,
+        "evi": 0.6456,
+        "cloud_fraction": 0.037,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-10-15",
+        "ndvi": 0.7866,
+        "evi": 0.6245,
+        "cloud_fraction": 0.054,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-11-15",
+        "ndvi": 0.7822,
+        "evi": 0.6268,
+        "cloud_fraction": 0.171,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-12-15",
+        "ndvi": 0.7763,
+        "evi": 0.6108,
+        "cloud_fraction": 0.12,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-01-15",
+        "ndvi": 0.7936,
+        "evi": 0.6354,
+        "cloud_fraction": 0.131,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-02-15",
+        "ndvi": 0.7968,
+        "evi": 0.6332,
+        "cloud_fraction": 0.098,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-03-15",
+        "ndvi": 0.8077,
+        "evi": 0.6376,
+        "cloud_fraction": 0.129,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-04-15",
+        "ndvi": 0.8145,
+        "evi": 0.6438,
+        "cloud_fraction": 0.143,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-05-15",
+        "ndvi": 0.8123,
+        "evi": 0.6517,
+        "cloud_fraction": 0.142,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-06-15",
+        "ndvi": 0.8193,
+        "evi": 0.6528,
+        "cloud_fraction": 0.176,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-07-15",
+        "ndvi": 0.8155,
+        "evi": 0.6452,
+        "cloud_fraction": 0.13,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-08-15",
+        "ndvi": 0.8175,
+        "evi": 0.6462,
+        "cloud_fraction": 0.142,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-09-15",
+        "ndvi": 0.8002,
+        "evi": 0.6384,
+        "cloud_fraction": 0.096,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-10-15",
+        "ndvi": 0.8002,
+        "evi": 0.6371,
+        "cloud_fraction": 0.175,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-11-15",
+        "ndvi": 0.7938,
+        "evi": 0.6265,
+        "cloud_fraction": 0.17,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-12-15",
+        "ndvi": 0.7881,
+        "evi": 0.622,
+        "cloud_fraction": 0.112,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-01-15",
+        "ndvi": 0.7828,
+        "evi": 0.6165,
+        "cloud_fraction": 0.029,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-02-15",
+        "ndvi": 0.7908,
+        "evi": 0.6329,
+        "cloud_fraction": 0.032,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-03-15",
+        "ndvi": 0.8034,
+        "evi": 0.6433,
+        "cloud_fraction": 0.078,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-04-15",
+        "ndvi": 0.8145,
+        "evi": 0.649,
+        "cloud_fraction": 0.142,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-05-15",
+        "ndvi": 0.8173,
+        "evi": 0.656,
+        "cloud_fraction": 0.084,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-06-15",
+        "ndvi": 0.8154,
+        "evi": 0.6441,
+        "cloud_fraction": 0.061,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-07-15",
+        "ndvi": 0.8115,
+        "evi": 0.6507,
+        "cloud_fraction": 0.041,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-08-15",
+        "ndvi": 0.8164,
+        "evi": 0.6527,
+        "cloud_fraction": 0.095,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-09-15",
+        "ndvi": 0.7948,
+        "evi": 0.6282,
+        "cloud_fraction": 0.17,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-10-15",
+        "ndvi": 0.7916,
+        "evi": 0.6325,
+        "cloud_fraction": 0.04,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-11-15",
+        "ndvi": 0.7792,
+        "evi": 0.6173,
+        "cloud_fraction": 0.076,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      }
+    ],
+    "ph-nsnp-sierra-madre": [
+      {
+        "observed_on": "2024-01-15",
+        "ndvi": 0.7483,
+        "evi": 0.5948,
+        "cloud_fraction": 0.068,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-02-15",
+        "ndvi": 0.7609,
+        "evi": 0.6067,
+        "cloud_fraction": 0.142,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-03-15",
+        "ndvi": 0.7613,
+        "evi": 0.6083,
+        "cloud_fraction": 0.137,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-04-15",
+        "ndvi": 0.7715,
+        "evi": 0.6079,
+        "cloud_fraction": 0.092,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-05-15",
+        "ndvi": 0.7834,
+        "evi": 0.6231,
+        "cloud_fraction": 0.081,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-06-15",
+        "ndvi": 0.7801,
+        "evi": 0.6154,
+        "cloud_fraction": 0.073,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-07-15",
+        "ndvi": 0.7803,
+        "evi": 0.6195,
+        "cloud_fraction": 0.082,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-08-15",
+        "ndvi": 0.7776,
+        "evi": 0.6179,
+        "cloud_fraction": 0.092,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-09-15",
+        "ndvi": 0.7553,
+        "evi": 0.6005,
+        "cloud_fraction": 0.099,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-10-15",
+        "ndvi": 0.7505,
+        "evi": 0.6006,
+        "cloud_fraction": 0.12,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-11-15",
+        "ndvi": 0.7488,
+        "evi": 0.5984,
+        "cloud_fraction": 0.083,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-12-15",
+        "ndvi": 0.7536,
+        "evi": 0.6002,
+        "cloud_fraction": 0.081,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-01-15",
+        "ndvi": 0.7474,
+        "evi": 0.5985,
+        "cloud_fraction": 0.117,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-02-15",
+        "ndvi": 0.7462,
+        "evi": 0.5961,
+        "cloud_fraction": 0.086,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-03-15",
+        "ndvi": 0.7588,
+        "evi": 0.602,
+        "cloud_fraction": 0.053,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-04-15",
+        "ndvi": 0.7727,
+        "evi": 0.615,
+        "cloud_fraction": 0.094,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-05-15",
+        "ndvi": 0.7756,
+        "evi": 0.614,
+        "cloud_fraction": 0.131,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-06-15",
+        "ndvi": 0.7833,
+        "evi": 0.6169,
+        "cloud_fraction": 0.121,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-07-15",
+        "ndvi": 0.7808,
+        "evi": 0.6262,
+        "cloud_fraction": 0.144,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-08-15",
+        "ndvi": 0.7772,
+        "evi": 0.619,
+        "cloud_fraction": 0.156,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-09-15",
+        "ndvi": 0.7658,
+        "evi": 0.605,
+        "cloud_fraction": 0.135,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-10-15",
+        "ndvi": 0.7559,
+        "evi": 0.6002,
+        "cloud_fraction": 0.058,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-11-15",
+        "ndvi": 0.7552,
+        "evi": 0.603,
+        "cloud_fraction": 0.146,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-12-15",
+        "ndvi": 0.7419,
+        "evi": 0.5844,
+        "cloud_fraction": 0.049,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-01-15",
+        "ndvi": 0.7241,
+        "evi": 0.5718,
+        "cloud_fraction": 0.139,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-02-15",
+        "ndvi": 0.7024,
+        "evi": 0.5619,
+        "cloud_fraction": 0.029,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-03-15",
+        "ndvi": 0.6803,
+        "evi": 0.5424,
+        "cloud_fraction": 0.1,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-04-15",
+        "ndvi": 0.6627,
+        "evi": 0.5276,
+        "cloud_fraction": 0.122,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-05-15",
+        "ndvi": 0.6327,
+        "evi": 0.4934,
+        "cloud_fraction": 0.177,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-06-15",
+        "ndvi": 0.6146,
+        "evi": 0.4842,
+        "cloud_fraction": 0.038,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-07-15",
+        "ndvi": 0.5941,
+        "evi": 0.4654,
+        "cloud_fraction": 0.046,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-08-15",
+        "ndvi": 0.5749,
+        "evi": 0.4536,
+        "cloud_fraction": 0.117,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-09-15",
+        "ndvi": 0.5553,
+        "evi": 0.441,
+        "cloud_fraction": 0.156,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-10-15",
+        "ndvi": 0.5211,
+        "evi": 0.4076,
+        "cloud_fraction": 0.127,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-11-15",
+        "ndvi": 0.5122,
+        "evi": 0.4005,
+        "cloud_fraction": 0.092,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      }
+    ],
+    "ph-aurora-sierra-madre": [
+      {
+        "observed_on": "2024-01-15",
+        "ndvi": 0.734,
+        "evi": 0.5817,
+        "cloud_fraction": 0.143,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-02-15",
+        "ndvi": 0.7425,
+        "evi": 0.5869,
+        "cloud_fraction": 0.107,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-03-15",
+        "ndvi": 0.7451,
+        "evi": 0.5935,
+        "cloud_fraction": 0.172,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-04-15",
+        "ndvi": 0.7527,
+        "evi": 0.6017,
+        "cloud_fraction": 0.126,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-05-15",
+        "ndvi": 0.7485,
+        "evi": 0.5912,
+        "cloud_fraction": 0.021,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-06-15",
+        "ndvi": 0.7521,
+        "evi": 0.5926,
+        "cloud_fraction": 0.066,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-07-15",
+        "ndvi": 0.7419,
+        "evi": 0.5824,
+        "cloud_fraction": 0.143,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-08-15",
+        "ndvi": 0.7364,
+        "evi": 0.5857,
+        "cloud_fraction": 0.165,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-09-15",
+        "ndvi": 0.7254,
+        "evi": 0.5758,
+        "cloud_fraction": 0.041,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-10-15",
+        "ndvi": 0.7123,
+        "evi": 0.5665,
+        "cloud_fraction": 0.034,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-11-15",
+        "ndvi": 0.7179,
+        "evi": 0.5657,
+        "cloud_fraction": 0.161,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-12-15",
+        "ndvi": 0.713,
+        "evi": 0.5595,
+        "cloud_fraction": 0.084,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-01-15",
+        "ndvi": 0.7053,
+        "evi": 0.5551,
+        "cloud_fraction": 0.06,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-02-15",
+        "ndvi": 0.7071,
+        "evi": 0.5595,
+        "cloud_fraction": 0.063,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-03-15",
+        "ndvi": 0.7161,
+        "evi": 0.5677,
+        "cloud_fraction": 0.108,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-04-15",
+        "ndvi": 0.7126,
+        "evi": 0.5693,
+        "cloud_fraction": 0.083,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-05-15",
+        "ndvi": 0.7219,
+        "evi": 0.5681,
+        "cloud_fraction": 0.065,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-06-15",
+        "ndvi": 0.7247,
+        "evi": 0.5734,
+        "cloud_fraction": 0.168,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-07-15",
+        "ndvi": 0.7181,
+        "evi": 0.5673,
+        "cloud_fraction": 0.154,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-08-15",
+        "ndvi": 0.7154,
+        "evi": 0.5722,
+        "cloud_fraction": 0.156,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-09-15",
+        "ndvi": 0.7012,
+        "evi": 0.5589,
+        "cloud_fraction": 0.043,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-10-15",
+        "ndvi": 0.6832,
+        "evi": 0.5343,
+        "cloud_fraction": 0.127,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-11-15",
+        "ndvi": 0.6861,
+        "evi": 0.539,
+        "cloud_fraction": 0.141,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-12-15",
+        "ndvi": 0.6727,
+        "evi": 0.5358,
+        "cloud_fraction": 0.046,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-01-15",
+        "ndvi": 0.673,
+        "evi": 0.5295,
+        "cloud_fraction": 0.094,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-02-15",
+        "ndvi": 0.6844,
+        "evi": 0.5413,
+        "cloud_fraction": 0.152,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-03-15",
+        "ndvi": 0.6787,
+        "evi": 0.5383,
+        "cloud_fraction": 0.031,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-04-15",
+        "ndvi": 0.6845,
+        "evi": 0.5403,
+        "cloud_fraction": 0.159,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-05-15",
+        "ndvi": 0.6975,
+        "evi": 0.5546,
+        "cloud_fraction": 0.049,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-06-15",
+        "ndvi": 0.7014,
+        "evi": 0.56,
+        "cloud_fraction": 0.111,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-07-15",
+        "ndvi": 0.6948,
+        "evi": 0.55,
+        "cloud_fraction": 0.151,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-08-15",
+        "ndvi": 0.6801,
+        "evi": 0.5386,
+        "cloud_fraction": 0.062,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-09-15",
+        "ndvi": 0.6738,
+        "evi": 0.533,
+        "cloud_fraction": 0.145,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-10-15",
+        "ndvi": 0.6681,
+        "evi": 0.5325,
+        "cloud_fraction": 0.124,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-11-15",
+        "ndvi": 0.6558,
+        "evi": 0.5132,
+        "cloud_fraction": 0.022,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      }
+    ],
+    "ph-mt-pulag-agno": [
+      {
+        "observed_on": "2024-01-15",
+        "ndvi": 0.699,
+        "evi": 0.5526,
+        "cloud_fraction": 0.171,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-02-15",
+        "ndvi": 0.7086,
+        "evi": 0.5648,
+        "cloud_fraction": 0.034,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-03-15",
+        "ndvi": 0.7106,
+        "evi": 0.5637,
+        "cloud_fraction": 0.094,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-04-15",
+        "ndvi": 0.7131,
+        "evi": 0.5638,
+        "cloud_fraction": 0.095,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-05-15",
+        "ndvi": 0.731,
+        "evi": 0.5841,
+        "cloud_fraction": 0.061,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-06-15",
+        "ndvi": 0.7299,
+        "evi": 0.5756,
+        "cloud_fraction": 0.084,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-07-15",
+        "ndvi": 0.7175,
+        "evi": 0.5665,
+        "cloud_fraction": 0.12,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-08-15",
+        "ndvi": 0.7224,
+        "evi": 0.5735,
+        "cloud_fraction": 0.143,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-09-15",
+        "ndvi": 0.7111,
+        "evi": 0.5659,
+        "cloud_fraction": 0.051,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-10-15",
+        "ndvi": 0.6998,
+        "evi": 0.5526,
+        "cloud_fraction": 0.15,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-11-15",
+        "ndvi": 0.696,
+        "evi": 0.5536,
+        "cloud_fraction": 0.083,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-12-15",
+        "ndvi": 0.6909,
+        "evi": 0.5438,
+        "cloud_fraction": 0.106,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-01-15",
+        "ndvi": 0.6956,
+        "evi": 0.5469,
+        "cloud_fraction": 0.161,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-02-15",
+        "ndvi": 0.705,
+        "evi": 0.5559,
+        "cloud_fraction": 0.084,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-03-15",
+        "ndvi": 0.7072,
+        "evi": 0.5617,
+        "cloud_fraction": 0.081,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-04-15",
+        "ndvi": 0.7179,
+        "evi": 0.5645,
+        "cloud_fraction": 0.091,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-05-15",
+        "ndvi": 0.7174,
+        "evi": 0.5641,
+        "cloud_fraction": 0.119,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-06-15",
+        "ndvi": 0.7268,
+        "evi": 0.5765,
+        "cloud_fraction": 0.102,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-07-15",
+        "ndvi": 0.7263,
+        "evi": 0.571,
+        "cloud_fraction": 0.171,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-08-15",
+        "ndvi": 0.725,
+        "evi": 0.5692,
+        "cloud_fraction": 0.096,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-09-15",
+        "ndvi": 0.7167,
+        "evi": 0.5714,
+        "cloud_fraction": 0.027,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-10-15",
+        "ndvi": 0.707,
+        "evi": 0.5568,
+        "cloud_fraction": 0.044,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-11-15",
+        "ndvi": 0.6953,
+        "evi": 0.5508,
+        "cloud_fraction": 0.125,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-12-15",
+        "ndvi": 0.6986,
+        "evi": 0.5474,
+        "cloud_fraction": 0.09,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-01-15",
+        "ndvi": 0.7065,
+        "evi": 0.5535,
+        "cloud_fraction": 0.078,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-02-15",
+        "ndvi": 0.7025,
+        "evi": 0.5556,
+        "cloud_fraction": 0.049,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-03-15",
+        "ndvi": 0.7055,
+        "evi": 0.559,
+        "cloud_fraction": 0.067,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-04-15",
+        "ndvi": 0.7131,
+        "evi": 0.5615,
+        "cloud_fraction": 0.026,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-05-15",
+        "ndvi": 0.7187,
+        "evi": 0.5664,
+        "cloud_fraction": 0.164,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-06-15",
+        "ndvi": 0.7308,
+        "evi": 0.5793,
+        "cloud_fraction": 0.035,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-07-15",
+        "ndvi": 0.721,
+        "evi": 0.5661,
+        "cloud_fraction": 0.07,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-08-15",
+        "ndvi": 0.7136,
+        "evi": 0.5688,
+        "cloud_fraction": 0.109,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-09-15",
+        "ndvi": 0.7065,
+        "evi": 0.563,
+        "cloud_fraction": 0.076,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-10-15",
+        "ndvi": 0.6996,
+        "evi": 0.5537,
+        "cloud_fraction": 0.076,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-11-15",
+        "ndvi": 0.7043,
+        "evi": 0.5581,
+        "cloud_fraction": 0.056,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      }
+    ],
+    "ph-samar-island": [
+      {
+        "observed_on": "2024-01-15",
+        "ndvi": 0.7433,
+        "evi": 0.59,
+        "cloud_fraction": 0.163,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-02-15",
+        "ndvi": 0.7337,
+        "evi": 0.5849,
+        "cloud_fraction": 0.087,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-03-15",
+        "ndvi": 0.7106,
+        "evi": 0.5664,
+        "cloud_fraction": 0.113,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-04-15",
+        "ndvi": 0.6904,
+        "evi": 0.5424,
+        "cloud_fraction": 0.175,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-05-15",
+        "ndvi": 0.671,
+        "evi": 0.5245,
+        "cloud_fraction": 0.104,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-06-15",
+        "ndvi": 0.6569,
+        "evi": 0.5155,
+        "cloud_fraction": 0.122,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-07-15",
+        "ndvi": 0.6503,
+        "evi": 0.5135,
+        "cloud_fraction": 0.174,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-08-15",
+        "ndvi": 0.6314,
+        "evi": 0.4958,
+        "cloud_fraction": 0.135,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-09-15",
+        "ndvi": 0.6133,
+        "evi": 0.483,
+        "cloud_fraction": 0.122,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-10-15",
+        "ndvi": 0.6259,
+        "evi": 0.4924,
+        "cloud_fraction": 0.155,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-11-15",
+        "ndvi": 0.6473,
+        "evi": 0.5158,
+        "cloud_fraction": 0.066,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-12-15",
+        "ndvi": 0.6622,
+        "evi": 0.5223,
+        "cloud_fraction": 0.028,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-01-15",
+        "ndvi": 0.6759,
+        "evi": 0.5341,
+        "cloud_fraction": 0.025,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-02-15",
+        "ndvi": 0.6823,
+        "evi": 0.5398,
+        "cloud_fraction": 0.163,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-03-15",
+        "ndvi": 0.6976,
+        "evi": 0.55,
+        "cloud_fraction": 0.098,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-04-15",
+        "ndvi": 0.7141,
+        "evi": 0.5699,
+        "cloud_fraction": 0.093,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-05-15",
+        "ndvi": 0.7524,
+        "evi": 0.5934,
+        "cloud_fraction": 0.089,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-06-15",
+        "ndvi": 0.7563,
+        "evi": 0.5978,
+        "cloud_fraction": 0.123,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-07-15",
+        "ndvi": 0.7525,
+        "evi": 0.5918,
+        "cloud_fraction": 0.115,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-08-15",
+        "ndvi": 0.7483,
+        "evi": 0.5904,
+        "cloud_fraction": 0.024,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-09-15",
+        "ndvi": 0.7321,
+        "evi": 0.5751,
+        "cloud_fraction": 0.083,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-10-15",
+        "ndvi": 0.732,
+        "evi": 0.5789,
+        "cloud_fraction": 0.022,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-11-15",
+        "ndvi": 0.725,
+        "evi": 0.5716,
+        "cloud_fraction": 0.073,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-12-15",
+        "ndvi": 0.7186,
+        "evi": 0.5686,
+        "cloud_fraction": 0.092,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-01-15",
+        "ndvi": 0.7173,
+        "evi": 0.5729,
+        "cloud_fraction": 0.02,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-02-15",
+        "ndvi": 0.7331,
+        "evi": 0.5792,
+        "cloud_fraction": 0.134,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-03-15",
+        "ndvi": 0.7374,
+        "evi": 0.5823,
+        "cloud_fraction": 0.112,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-04-15",
+        "ndvi": 0.7528,
+        "evi": 0.6008,
+        "cloud_fraction": 0.105,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-05-15",
+        "ndvi": 0.7529,
+        "evi": 0.6005,
+        "cloud_fraction": 0.106,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-06-15",
+        "ndvi": 0.7482,
+        "evi": 0.5879,
+        "cloud_fraction": 0.101,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-07-15",
+        "ndvi": 0.7495,
+        "evi": 0.5944,
+        "cloud_fraction": 0.152,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-08-15",
+        "ndvi": 0.7446,
+        "evi": 0.5883,
+        "cloud_fraction": 0.079,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-09-15",
+        "ndvi": 0.7456,
+        "evi": 0.59,
+        "cloud_fraction": 0.171,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-10-15",
+        "ndvi": 0.7293,
+        "evi": 0.574,
+        "cloud_fraction": 0.091,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-11-15",
+        "ndvi": 0.7239,
+        "evi": 0.5787,
+        "cloud_fraction": 0.134,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      }
+    ],
+    "ph-mt-kitanglad": [
+      {
+        "observed_on": "2024-01-15",
+        "ndvi": 0.7159,
+        "evi": 0.5683,
+        "cloud_fraction": 0.088,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-02-15",
+        "ndvi": 0.7237,
+        "evi": 0.5679,
+        "cloud_fraction": 0.139,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-03-15",
+        "ndvi": 0.7411,
+        "evi": 0.5852,
+        "cloud_fraction": 0.148,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-04-15",
+        "ndvi": 0.7485,
+        "evi": 0.5966,
+        "cloud_fraction": 0.1,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-05-15",
+        "ndvi": 0.7405,
+        "evi": 0.591,
+        "cloud_fraction": 0.082,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-06-15",
+        "ndvi": 0.741,
+        "evi": 0.5836,
+        "cloud_fraction": 0.113,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-07-15",
+        "ndvi": 0.7425,
+        "evi": 0.5901,
+        "cloud_fraction": 0.046,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-08-15",
+        "ndvi": 0.7407,
+        "evi": 0.5847,
+        "cloud_fraction": 0.103,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-09-15",
+        "ndvi": 0.7298,
+        "evi": 0.5813,
+        "cloud_fraction": 0.171,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-10-15",
+        "ndvi": 0.7336,
+        "evi": 0.5761,
+        "cloud_fraction": 0.175,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-11-15",
+        "ndvi": 0.7173,
+        "evi": 0.5728,
+        "cloud_fraction": 0.124,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-12-15",
+        "ndvi": 0.7136,
+        "evi": 0.5688,
+        "cloud_fraction": 0.133,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-01-15",
+        "ndvi": 0.7228,
+        "evi": 0.5786,
+        "cloud_fraction": 0.156,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-02-15",
+        "ndvi": 0.7202,
+        "evi": 0.5705,
+        "cloud_fraction": 0.059,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-03-15",
+        "ndvi": 0.7351,
+        "evi": 0.5768,
+        "cloud_fraction": 0.163,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-04-15",
+        "ndvi": 0.7385,
+        "evi": 0.5908,
+        "cloud_fraction": 0.128,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-05-15",
+        "ndvi": 0.7471,
+        "evi": 0.5914,
+        "cloud_fraction": 0.166,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-06-15",
+        "ndvi": 0.7453,
+        "evi": 0.5971,
+        "cloud_fraction": 0.116,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-07-15",
+        "ndvi": 0.7472,
+        "evi": 0.592,
+        "cloud_fraction": 0.077,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-08-15",
+        "ndvi": 0.7423,
+        "evi": 0.5923,
+        "cloud_fraction": 0.117,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-09-15",
+        "ndvi": 0.7324,
+        "evi": 0.5787,
+        "cloud_fraction": 0.117,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-10-15",
+        "ndvi": 0.7269,
+        "evi": 0.5724,
+        "cloud_fraction": 0.132,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-11-15",
+        "ndvi": 0.7252,
+        "evi": 0.5776,
+        "cloud_fraction": 0.156,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-12-15",
+        "ndvi": 0.7181,
+        "evi": 0.5676,
+        "cloud_fraction": 0.031,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-01-15",
+        "ndvi": 0.7157,
+        "evi": 0.5617,
+        "cloud_fraction": 0.071,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-02-15",
+        "ndvi": 0.7207,
+        "evi": 0.5703,
+        "cloud_fraction": 0.145,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-03-15",
+        "ndvi": 0.7348,
+        "evi": 0.5824,
+        "cloud_fraction": 0.049,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-04-15",
+        "ndvi": 0.744,
+        "evi": 0.5958,
+        "cloud_fraction": 0.093,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-05-15",
+        "ndvi": 0.6797,
+        "evi": 0.5316,
+        "cloud_fraction": 0.109,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-06-15",
+        "ndvi": 0.6378,
+        "evi": 0.506,
+        "cloud_fraction": 0.07,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-07-15",
+        "ndvi": 0.6036,
+        "evi": 0.4739,
+        "cloud_fraction": 0.165,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-08-15",
+        "ndvi": 0.5581,
+        "evi": 0.4398,
+        "cloud_fraction": 0.134,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-09-15",
+        "ndvi": 0.522,
+        "evi": 0.405,
+        "cloud_fraction": 0.091,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-10-15",
+        "ndvi": 0.481,
+        "evi": 0.3778,
+        "cloud_fraction": 0.143,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-11-15",
+        "ndvi": 0.453,
+        "evi": 0.3487,
+        "cloud_fraction": 0.082,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      }
+    ],
+    "ph-mt-apo": [
+      {
+        "observed_on": "2024-01-15",
+        "ndvi": 0.7512,
+        "evi": 0.596,
+        "cloud_fraction": 0.113,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-02-15",
+        "ndvi": 0.7574,
+        "evi": 0.6048,
+        "cloud_fraction": 0.027,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-03-15",
+        "ndvi": 0.7733,
+        "evi": 0.6182,
+        "cloud_fraction": 0.115,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-04-15",
+        "ndvi": 0.7871,
+        "evi": 0.6292,
+        "cloud_fraction": 0.138,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-05-15",
+        "ndvi": 0.7886,
+        "evi": 0.6217,
+        "cloud_fraction": 0.04,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-06-15",
+        "ndvi": 0.8011,
+        "evi": 0.6392,
+        "cloud_fraction": 0.077,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-07-15",
+        "ndvi": 0.7908,
+        "evi": 0.6269,
+        "cloud_fraction": 0.178,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-08-15",
+        "ndvi": 0.7813,
+        "evi": 0.6244,
+        "cloud_fraction": 0.085,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-09-15",
+        "ndvi": 0.7716,
+        "evi": 0.6076,
+        "cloud_fraction": 0.157,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-10-15",
+        "ndvi": 0.7551,
+        "evi": 0.5959,
+        "cloud_fraction": 0.135,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-11-15",
+        "ndvi": 0.7383,
+        "evi": 0.5846,
+        "cloud_fraction": 0.032,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-12-15",
+        "ndvi": 0.7428,
+        "evi": 0.5941,
+        "cloud_fraction": 0.078,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-01-15",
+        "ndvi": 0.7482,
+        "evi": 0.5917,
+        "cloud_fraction": 0.075,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-02-15",
+        "ndvi": 0.7516,
+        "evi": 0.5987,
+        "cloud_fraction": 0.022,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-03-15",
+        "ndvi": 0.7688,
+        "evi": 0.61,
+        "cloud_fraction": 0.115,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-04-15",
+        "ndvi": 0.7775,
+        "evi": 0.6155,
+        "cloud_fraction": 0.128,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-05-15",
+        "ndvi": 0.7851,
+        "evi": 0.6195,
+        "cloud_fraction": 0.115,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-06-15",
+        "ndvi": 0.7973,
+        "evi": 0.6338,
+        "cloud_fraction": 0.174,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-07-15",
+        "ndvi": 0.7942,
+        "evi": 0.6353,
+        "cloud_fraction": 0.07,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-08-15",
+        "ndvi": 0.7788,
+        "evi": 0.6166,
+        "cloud_fraction": 0.146,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-09-15",
+        "ndvi": 0.7701,
+        "evi": 0.6089,
+        "cloud_fraction": 0.022,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-10-15",
+        "ndvi": 0.7512,
+        "evi": 0.6002,
+        "cloud_fraction": 0.116,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-11-15",
+        "ndvi": 0.7468,
+        "evi": 0.5978,
+        "cloud_fraction": 0.14,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-12-15",
+        "ndvi": 0.7422,
+        "evi": 0.5857,
+        "cloud_fraction": 0.026,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-01-15",
+        "ndvi": 0.7463,
+        "evi": 0.5973,
+        "cloud_fraction": 0.06,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-02-15",
+        "ndvi": 0.7492,
+        "evi": 0.5977,
+        "cloud_fraction": 0.171,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-03-15",
+        "ndvi": 0.7717,
+        "evi": 0.6161,
+        "cloud_fraction": 0.177,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-04-15",
+        "ndvi": 0.7792,
+        "evi": 0.622,
+        "cloud_fraction": 0.095,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-05-15",
+        "ndvi": 0.7846,
+        "evi": 0.6269,
+        "cloud_fraction": 0.078,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-06-15",
+        "ndvi": 0.7903,
+        "evi": 0.6293,
+        "cloud_fraction": 0.11,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-07-15",
+        "ndvi": 0.7871,
+        "evi": 0.626,
+        "cloud_fraction": 0.058,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-08-15",
+        "ndvi": 0.7851,
+        "evi": 0.6185,
+        "cloud_fraction": 0.064,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-09-15",
+        "ndvi": 0.7716,
+        "evi": 0.609,
+        "cloud_fraction": 0.16,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-10-15",
+        "ndvi": 0.7467,
+        "evi": 0.5977,
+        "cloud_fraction": 0.129,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-11-15",
+        "ndvi": 0.74,
+        "evi": 0.5921,
+        "cloud_fraction": 0.142,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      }
+    ],
+    "ph-agusan-marsh": [
+      {
+        "observed_on": "2024-01-15",
+        "ndvi": 0.6753,
+        "evi": 0.5379,
+        "cloud_fraction": 0.055,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-02-15",
+        "ndvi": 0.6825,
+        "evi": 0.5365,
+        "cloud_fraction": 0.13,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-03-15",
+        "ndvi": 0.6821,
+        "evi": 0.5442,
+        "cloud_fraction": 0.068,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-04-15",
+        "ndvi": 0.6994,
+        "evi": 0.5488,
+        "cloud_fraction": 0.131,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-05-15",
+        "ndvi": 0.7004,
+        "evi": 0.554,
+        "cloud_fraction": 0.038,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-06-15",
+        "ndvi": 0.6937,
+        "evi": 0.5527,
+        "cloud_fraction": 0.07,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-07-15",
+        "ndvi": 0.688,
+        "evi": 0.5439,
+        "cloud_fraction": 0.162,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-08-15",
+        "ndvi": 0.6848,
+        "evi": 0.5379,
+        "cloud_fraction": 0.169,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-09-15",
+        "ndvi": 0.6766,
+        "evi": 0.5311,
+        "cloud_fraction": 0.074,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-10-15",
+        "ndvi": 0.6602,
+        "evi": 0.5191,
+        "cloud_fraction": 0.137,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-11-15",
+        "ndvi": 0.6435,
+        "evi": 0.5044,
+        "cloud_fraction": 0.142,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2024-12-15",
+        "ndvi": 0.6498,
+        "evi": 0.5163,
+        "cloud_fraction": 0.063,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-01-15",
+        "ndvi": 0.6508,
+        "evi": 0.5186,
+        "cloud_fraction": 0.139,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-02-15",
+        "ndvi": 0.6528,
+        "evi": 0.5112,
+        "cloud_fraction": 0.065,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-03-15",
+        "ndvi": 0.6604,
+        "evi": 0.5242,
+        "cloud_fraction": 0.094,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-04-15",
+        "ndvi": 0.6692,
+        "evi": 0.5279,
+        "cloud_fraction": 0.025,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-05-15",
+        "ndvi": 0.6781,
+        "evi": 0.5414,
+        "cloud_fraction": 0.122,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-06-15",
+        "ndvi": 0.6651,
+        "evi": 0.5268,
+        "cloud_fraction": 0.143,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-07-15",
+        "ndvi": 0.6636,
+        "evi": 0.5277,
+        "cloud_fraction": 0.175,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-08-15",
+        "ndvi": 0.6589,
+        "evi": 0.5154,
+        "cloud_fraction": 0.144,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-09-15",
+        "ndvi": 0.6503,
+        "evi": 0.5163,
+        "cloud_fraction": 0.087,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-10-15",
+        "ndvi": 0.6408,
+        "evi": 0.5068,
+        "cloud_fraction": 0.153,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-11-15",
+        "ndvi": 0.6309,
+        "evi": 0.5007,
+        "cloud_fraction": 0.15,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2025-12-15",
+        "ndvi": 0.6153,
+        "evi": 0.4851,
+        "cloud_fraction": 0.146,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-01-15",
+        "ndvi": 0.6259,
+        "evi": 0.4989,
+        "cloud_fraction": 0.044,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-02-15",
+        "ndvi": 0.6261,
+        "evi": 0.4964,
+        "cloud_fraction": 0.116,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-03-15",
+        "ndvi": 0.6339,
+        "evi": 0.4986,
+        "cloud_fraction": 0.09,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-04-15",
+        "ndvi": 0.6489,
+        "evi": 0.5123,
+        "cloud_fraction": 0.053,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-05-15",
+        "ndvi": 0.6503,
+        "evi": 0.5095,
+        "cloud_fraction": 0.09,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-06-15",
+        "ndvi": 0.6398,
+        "evi": 0.5001,
+        "cloud_fraction": 0.082,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-07-15",
+        "ndvi": 0.644,
+        "evi": 0.5034,
+        "cloud_fraction": 0.105,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-08-15",
+        "ndvi": 0.6402,
+        "evi": 0.5066,
+        "cloud_fraction": 0.083,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-09-15",
+        "ndvi": 0.6186,
+        "evi": 0.4925,
+        "cloud_fraction": 0.169,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-10-15",
+        "ndvi": 0.6145,
+        "evi": 0.4881,
+        "cloud_fraction": 0.143,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      },
+      {
+        "observed_on": "2026-11-15",
+        "ndvi": 0.6042,
+        "evi": 0.4706,
+        "cloud_fraction": 0.175,
+        "source": "synthetic-sentinel-like-monthly-composite"
+      }
+    ]
+  }
+}
