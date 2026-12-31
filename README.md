@@ -127,3 +127,65 @@ python3 -m pytest
 ```
 
 The suite covers sample-data labels, scoring, SQLite pipeline writes, API routes, offline triage, and the Supabase PostGIS schema.
+
+---
+
+## Portfolio summary
+
+**CanopyWatch** is listed on [charlenecordero.com/portfolio](https://charlenecordero.com/portfolio) under **GIS & Remote Sensing**.
+
+Urban heat and canopy explorer. Compare green cover with heat pockets in any city or barangay.
+
+- **Portfolio status:** Concept
+- **Live demo:** None published yet
+- **Portfolio tags:** GIS / Remote Sensing, Canopy, Urban heat
+- **Note:** The portfolio lists this project as a concept. Any code in this repository is an early prototype or related groundwork, not a finished product.
+
+## Features
+
+- Forest and canopy monitoring from sample satellite-style data
+- Alert scoring and triage
+- Dashboard map
+
+## Tech stack
+
+- GIS / Remote Sensing
+- Canopy
+- Urban heat
+
+## Usage
+
+1. Run the pipeline on the sample data.
+2. Open the dashboard to explore zones and alerts.
+
+## Project structure
+
+Top-level files and folders:
+
+```
+.env.example
+.gitignore
+README.md
+canopywatch/
+data/
+frontend/
+pytest.ini
+requirements.txt
+schema/
+scripts/
+tests/
+wrangler.toml
+```
+
+## Roadmap
+
+- Urban heat and canopy comparison for cities and barangays, as described on the portfolio
+- Public demo deployment
+
+## License
+
+No license file is included yet. Until one is added, all rights are reserved by the author. Ask before reusing the code or content.
+
+## Author
+
+Charlene Cordero — [charlenecordero.com](https://charlenecordero.com) · [Portfolio](https://charlenecordero.com/portfolio) · GitHub [@chainnes](https://github.com/chainnes)
